@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Rust IDM",
+  "description": "Send browser downloads, media streams and pages to Rust IDM.",
+  "version": "0.1.0",
+  "minimum_chrome_version": "102",
+  "incognito": "split",
+  "permissions": [
+    "downloads", "contextMenus", "webRequest", "nativeMessaging", "storage", "tabs", "cookies"
+  ],
+  "host_permissions": ["<all_urls>"],
+  "background": { "service_worker": "background.js" },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "Rust IDM",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  }
+}

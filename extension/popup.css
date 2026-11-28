@@ -1,0 +1,30 @@
+:root {
+  font: 14px "Segoe UI", Arial, sans-serif;
+  color: #192f40;
+  background: #fafcfe;
+  accent-color: #196b9b;
+}
+* { box-sizing: border-box; }
+body { width: 348px; margin: 0; padding: 18px; }
+header, .row, dl div { display: flex; align-items: center; }
+header { gap: 10px; }
+h1 { font-size: 21px; margin: 0; }
+h2, strong { font-size: 14px; font-weight: 650; }
+h2 { margin: 0 0 10px; }
+dl { background: #edf3f7; border-radius: 8px; padding: 9px 12px; }
+dl div, .row { justify-content: space-between; gap: 12px; padding: 3px 0; }
+dd { margin: 0; color: #506474; }
+dd[data-online="true"] { color: #13684c; }
+section { border-top: 1px solid #d6e0e7; padding: 13px 0; }
+input[type="checkbox"] { width: 18px; height: 18px; }
+input[type="number"] { width: 76px; padding: 4px 6px; }
+input, button { font: inherit; }
+button { cursor: pointer; border-radius: 5px; border: 1px solid #196b9b; padding: 5px 9px; color: #165c85; background: white; }
+button:disabled { opacity: .6; cursor: default; }
+#grab { background: #196b9b; color: white; padding: 8px; width: 100%; }
+ul { list-style: none; padding: 0; margin: 0; max-height: 215px; overflow: auto; }
+li + li { margin-top: 12px; }
+li strong, li small { display: block; text-overflow: ellipsis; overflow: hidden; white-space: nowrap; }
+li small { color: #506474; margin: 2px 0 5px; }
+p { margin: 0; color: #506474; }
+#feedback:not(:empty) { margin-top: 10px; overflow-wrap: anywhere; }

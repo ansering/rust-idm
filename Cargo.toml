@@ -1,0 +1,37 @@
+[workspace]
+members = ["crates/idm-core", "crates/idm-gui", "crates/idm-msghost"]
+resolver = "3"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+
+[profile.release]
+lto = "thin"
+strip = "symbols"
+
+[workspace.dependencies]
+idm-core = { path = "crates/idm-core" }
+tokio = { version = "1", features = ["full"] }
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls", "stream", "cookies", "socks", "json"] }
+futures = "0.3"
+bytes = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+chrono = { version = "0.4", features = ["serde"] }
+url = { version = "2", features = ["serde"] }
+regex = "1"
+sha2 = "0.11"
+md-5 = "0.11"
+hex = "0.4"
+anyhow = "1"
+thiserror = "2"
+tracing = "0.1"
+tracing-subscriber = "0.3"
+uuid = { version = "1", features = ["v4", "serde"] }
+eframe = { version = "0.37", default-features = false, features = ["default_fonts", "glow", "x11"] }
+egui_extras = "0.37"
+rfd = "0.18"
+arboard = "3"
+tray-icon = "0.27"

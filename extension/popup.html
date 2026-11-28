@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rust IDM</title>
+  <link rel="stylesheet" href="popup.css">
+  <script src="browser.js" defer></script>
+  <script src="popup.js" defer></script>
+</head>
+<body>
+  <header><img src="icons/icon48.png" alt="" width="32" height="32"><h1>Rust IDM</h1></header>
+  <dl>
+    <div><dt>Native host</dt><dd id="host">Checking…</dd></div>
+    <div><dt>Desktop app</dt><dd id="desktop">Checking…</dd></div>
+  </dl>
+  <section aria-label="Capture settings">
+    <label class="row"><strong>Intercept downloads</strong><input type="checkbox" id="intercept" disabled></label>
+    <label class="row">Minimum size (MiB)<input type="number" min="0" step="any" id="min-size" required disabled></label>
+  </section>
+  <section>
+    <h2>Media on this tab</h2>
+    <p id="empty">No streams detected.</p>
+    <ul id="streams"></ul>
+  </section>
+  <button id="grab" disabled>Open page in Site Grabber</button>
+  <p id="feedback" role="status"></p>
+</body>
+</html>

@@ -1,0 +1,12 @@
+[package]
+name = "idm-msghost"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+idm-core.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+url.workspace = true
+anyhow.workspace = true
+tokio.workspace = true

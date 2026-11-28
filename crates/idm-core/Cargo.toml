@@ -1,0 +1,30 @@
+[package]
+name = "idm-core"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+tokio.workspace = true
+reqwest = { workspace = true, features = ["system-proxy"] }
+futures.workspace = true
+bytes.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+chrono.workspace = true
+url.workspace = true
+regex.workspace = true
+sha2.workspace = true
+md-5.workspace = true
+hex.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+uuid.workspace = true
+anyhow.workspace = true
+dirs = "7"
+percent-encoding = "2"
+tempfile = "3"
+scraper = "0.24"
+psl = "2"
+aes = "0.8"
+cbc = "0.1"
+tokio-util = "0.7"
